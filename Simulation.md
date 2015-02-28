@@ -82,15 +82,14 @@ Initialises "sparse matrix" type of unordered_map<pair<int,int>,<double> > and a
 
     void crossCorrelation(sparse_matrix &map_init, sparse_matrix &map_cmpr, sparse_matrix &map_cross);//calculates cross correlation
 
-Calculates cross correlations
+Calculates cross correlations.
 
     double autoCorrelation(sparse_matrix &map_init); //calculates autocorrelation
 
-calculates autocorrelation (unused currently)
-
+Calculates autocorrelation (unused currently).
     void printCorrelation(sparse_matrix &map_cross, double autoCorr, char flag);
 
-prints correlation data
+Prints correlation data.
     
     void periodicSolutions(sparse_matrix &map_cross,int &x,int &y, double &cross, int N);
 

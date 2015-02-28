@@ -1,5 +1,3 @@
-# **Explanation of Functions.h**
-
 ## Potential Well Functions 
 
     int matrixElement(int i,int j,int k,int l); //returns unreduced matrix element

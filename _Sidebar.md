@@ -1,3 +1,3 @@
 #Documentation
-
-1. [[functions.h|FUNCTIONS.H]]
+1. Simulation
+    1. [[Functions|FUNCTIONS.H]]

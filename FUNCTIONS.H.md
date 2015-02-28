@@ -1,6 +1,8 @@
 ## Potential Well Functions 
 
-    int matrixElement(int i,int j,int k,int l); //returns unreduced matrix element [matrixElement]
+    int matrixElement(int i,int j,int k,int l); //returns unreduced matrix element
+
+[matrixElement]
 
 Takes an ( i , j , k , l ) tensor element from the problem (with all zeros included) and returns the value of the matrix element due to the defining finite difference algorithm.
     

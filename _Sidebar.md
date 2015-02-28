@@ -1,1 +1,3 @@
-[[Potential Well Functions|internal-ref]]
+#Documentation
+
+1. [[functions.h|FUNCTIONS.H]]

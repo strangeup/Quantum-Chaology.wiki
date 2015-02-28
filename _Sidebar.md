@@ -1,5 +1,5 @@
 #Documentation
-Simulation
+###Simulation
 
 1. [[Usage|USAGE]]
 2. [[Main Body|MAIN.H]]

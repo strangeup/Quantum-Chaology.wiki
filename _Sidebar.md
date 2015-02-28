@@ -2,9 +2,9 @@
 ###Simulation
 
 1. [[Usage|USAGE]]
-2. [[Main Body|MAIN.H]]
-3. [[Functions|FUNCTIONS.H]]
-4. [[Headers|HEADERS.H]]
+2. [[Main Body|MAIN]]
+3. [[Functions|FUNCTIONS]]
+4. [[Headers|HEADERS]]
 
 ###Data Interpretation
 

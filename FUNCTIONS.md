@@ -10,7 +10,7 @@ Checks to see if point ( y , x ) is within the potential well. Will possibly be 
  
     int numberPoints(); //returns number of points in the potential well
 
-Returns the number of points in the well by looping through possible values and calling pointInWell.
+Returns the number of points in the well by iterating through possible values and calling pointInWell.
 
     void wrap(vector<int> &indexLookup); //wrapping function (passed by ref)
 

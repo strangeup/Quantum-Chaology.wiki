@@ -26,16 +26,17 @@ Returns a 'row' or 'column' (i or j) from the rank 4 tensor from the combined in
 
 ## Output Functions
 
-    void printEigenvalues(vector <double>  &vec, string name); //prints vector
-    void printMatrix(ublas::matrix<double> mat, string outputFilename); //prints matrix
-    void printWell(string filename); //prints potential well
-    void printEigenvectors(ublas::matrix<double> mat, string name); //prints vectors
+    void printEigenvalues(const vector <double>&vec, const string name, const char=','); //prints vector
+    template <typename boost_ublas_matrix>
+    void printMatrix(const boost_ublas_matrix& mat, const string outputFilename, const char delimiter=',');//prints matrix
+    void printWell(const string filename, const char=','); //prints potential well
+    void printEigenvectors(const ublas::matrix<double> mat, const string name, const char=','); //prints vectors
 
-Prints the object to a file. Possibly will be overloaded and/or used with template arguments  
+Prints the object to a file. Optional delimiter. Possibly will be overloaded and/or used with template arguments  
     
-    void sayWell(); //shows the potential well used in terminal
+    void printWell(); //shows the potential well used in terminal
 
-Prints the well to the terminal.
+Prints the well to the terminal renamed from saywell as of shuffle update.
 
 ## Utility Functions
 
@@ -47,6 +48,10 @@ Fairly self explanatory. Text needs a little tweaking.
      string namingConvention(); //naming convention for files
 
 Names files such that all of important information for reproduction of data is conveyed.
+
+     string file_extension(const char& delimiter); //returns the file extension deduced from delimiter
+
+returns an extension deduced from a delimiter;
 
 ## Main Body Functions
 

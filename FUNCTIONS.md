@@ -31,8 +31,10 @@ Returns a 'row' or 'column' (i or j) from the rank 4 tensor from the combined in
     void printMatrix(const boost_ublas_matrix& mat, const string outputFilename, const char delimiter=',');//prints matrix
     void printWell(const string filename, const char=','); //prints potential well
     void printEigenvectors(const ublas::matrix<double> mat, const string name, const char=','); //prints vectors
+    void printEigenvectors(const vector<vector <double> >& evecs, const char delimiter); //prints out vectors
 
-Prints the object to a file. Optional delimiter. Possibly will be overloaded and/or used with template arguments  
+
+Prints the object to a file. Optional delimiter. Eigenvectors may be modified for template arguments  
     
     void printWell(); //shows the potential well used in terminal
 
